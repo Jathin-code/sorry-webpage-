@@ -85,9 +85,6 @@ export default function Home() {
             <p className="font-headline text-4xl text-[#6a1b9a]">
               — Jathin 💫
             </p>
-            <p className="text-lg text-[#8e24aa]/80 italic">
-              💞 If you smiled even once while reading this, then my heart can rest tonight.
-            </p>
           </footer>
         </div>
       </main>
