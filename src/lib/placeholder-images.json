@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "couple-photo",
+      "description": "A romantic photo of a couple.",
+      "imageUrl": "https://images.unsplash.com/photo-1687119157032-639b85c7bc70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb3VwbGUlMjBzbWlsaW5nfGVufDB8fHx8MTc2ODc5Njc2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple smiling"
+    },
+    {
+      "id": "artistic-drawing",
+      "description": "An artistic drawing of the couple's photo.",
+      "imageUrl": "https://images.unsplash.com/photo-1580203784276-6ded72fea88a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb3VwbGUlMjBkcmF3aW5nfGVufDB8fHx8MTc2ODc5Njc2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "couple drawing"
+    }
+  ]
 }
