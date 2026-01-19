@@ -20,12 +20,16 @@ export default function Home() {
     "But if someday, after all this, your heart chooses me again —",
     "I’ll still be here, not to pressure you,",
     "but to love you genuinely, softly, and truly. 💖",
+    "You had done so much for me, Ji — more than I ever deserved.",
+    "You cared, you stayed, and you tried… even when things weren’t easy.",
+    "And for that, I’ll always be grateful to you. 🙏💫",
     "I’ll always wait for you, my dear Ji.",
     "My love for you is never-ending.",
     "Even if I’m far away, I’ll always wish you happiness in every step of your journey. 🌼",
     "I really miss you so much, Jiii 🥺😭",
-    "There’s not a single day that goes by without thinking of you,",
-    "",
+    "There’s not a single day that goes by without thinking of you.",
+    "But I’ve learned that real love doesn’t fade —",
+    "it just grows quietly, with care, with patience, with understanding. 💞",
     "Just stay strong, study well, and keep smiling.",
     "You are, and will always be, my favorite person. 🌷",
   ];
@@ -77,9 +81,12 @@ export default function Home() {
             ))}
           </article>
 
-          <footer className="text-center opacity-0 animate-fade-in-up" style={{ animationDelay: `${initialDelay + 0.8 + message.length * 0.3}s` }}>
+          <footer className="text-center space-y-4 opacity-0 animate-fade-in-up" style={{ animationDelay: `${initialDelay + 0.8 + message.length * 0.3}s` }}>
             <p className="font-headline text-4xl text-[#6a1b9a]">
               — Jathin 💫
+            </p>
+            <p className="text-lg text-[#8e24aa]/80 italic">
+              💞 If you smiled even once while reading this, then my heart can rest tonight.
             </p>
           </footer>
         </div>
