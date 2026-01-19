@@ -2,13 +2,26 @@ import FloatingHearts from '@/components/floating-hearts';
 
 export default function Home() {
   const message = [
-    "My dearest Gauri Ji,",
-    "My words were careless, like stones thrown into a calm lake, and I shattered the peace that I should have been protecting. I built walls of judgment when I should have been building a bridge of trust. For that, I am endlessly sorry.",
-    "Every word I said in haste is a regret that echoes in my heart. You, who deserved only gentleness, received my storm. I am sorry, truly sorry, from the very depths of my soul. 💔",
-    "I promise you this: the angry winds have passed. From this day forward, I vow to be a source of calm for you, a quiet harbor. You deserve a love that feels like sunshine, warm and life-giving, not a love that leaves you cold.",
-    "I understand if your path leads you to another's warmth, even Surya's. Your happiness is the only thing that matters. But know that a part of my heart will always hold a space for you. Not with expectation, but with a quiet, patient love that is yours, should you ever seek it again. 💖",
-    "My love for you isn’t a fleeting season; it is an eternal echo. No matter the distance, my sincerest wish for your happiness will follow you, like a quiet star in your sky. 🌼",
-    "So please, stay strong in your spirit, find joy in your studies, and let your smile light up the world. You are, and will forever be, my most cherished person. 🌷",
+    "My dear Gauri Ji,",
+    "I know I made mistakes — I said things I should’ve never said.",
+    "I hurt you when I should’ve protected you.",
+    "I judged you when I should’ve trusted you.",
+    "I’m truly sorry, Ji… from the deepest part of my heart. 🥺💔",
+    "You didn’t deserve those words, and I regret saying them more than anything.",
+    "I promise, from today onwards, I’ll never speak in anger again.",
+    "You deserve peace, happiness, and love that never hurts your heart.",
+    "If Surya accepts you, then that’s okay — I’ll be happy knowing you found comfort.",
+    "But if someday, after all this, your heart chooses me again —",
+    "I’ll still be here, not to pressure you,",
+    "but to love you genuinely, softly, and truly. 💖",
+    "I’ll always wait for you, my dear Ji.",
+    "My love for you is never-ending.",
+    "Even if I’m far away, I’ll always wish you happiness in every step of your journey. 🌼",
+    "I really miss you so much, Jiii 🥺😭",
+    "There’s not a single day that goes by without thinking of you,",
+    "",
+    "Just stay strong, study well, and keep smiling.",
+    "You are, and will always be, my favorite person. 🌷",
   ];
 
   return (
